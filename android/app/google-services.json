@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "471744746368",
+    "project_id": "chatboxapp-b03da",
+    "storage_bucket": "chatboxapp-b03da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471744746368:android:b150597ad1dcf71eaa6765",
+        "android_client_info": {
+          "package_name": "com.example.chatboxapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "471744746368-ssbvubeev29g1hp5jcffpoqvr7gf64de.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI5IUhSe7QqTsbSrgmLiz2z1urjRP08ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "471744746368-ssbvubeev29g1hp5jcffpoqvr7gf64de.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "471744746368-3og4igrlh40pd6cj33eipv4mk7nomgi0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chatboxapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
